@@ -1,0 +1,4 @@
+# intentionally invalid: 1D LUT
+LUT_1D_SIZE 2
+0 0 0
+1 1 1

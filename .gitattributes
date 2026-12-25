@@ -1,0 +1,3 @@
+# Keep LF in the repo and working tree across Windows/macOS/Linux.
+# Matches Prettier's default and CI (ubuntu-latest). .cube parser accepts LF or CRLF.
+* text=auto eol=lf
