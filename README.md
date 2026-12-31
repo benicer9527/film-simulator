@@ -1,6 +1,10 @@
 # 胶片模拟 · Film Simulator
 
+[![CI](https://github.com/benicer9527/film-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/benicer9527/film-simulator/actions/workflows/ci.yml)
+
 纯前端、开源、**照片不出本机**的胶片模拟滤镜网站。上传 JPEG/PNG → 选择或导入 3D `.cube` LUT → 实时预览 → 调强度 → 导出。
+
+在线演示：[https://benicer9527.github.io/film-simulator/](https://benicer9527.github.io/film-simulator/)
 
 - 无后端、无账号、无云端存储；照片与 LUT 全程在浏览器本地处理（见 [docs/privacy.md](docs/privacy.md)）。
 - WebGL2 实时渲染，3D LUT 三线性插值，预览与导出共用同一条渲染链路。
