@@ -5,6 +5,11 @@
   "type": "module",
   "description": "Pure front-end, privacy-first film simulation with WebGL2 3D LUTs",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benicer9527/film-simulator.git"
+  },
+  "homepage": "https://benicer9527.github.io/film-simulator/",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
